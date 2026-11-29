@@ -47,7 +47,7 @@ lua tests/game_test.lua
 lua tests/progress_test.lua
 lua tests/duel_test.lua
 lua tests/score_chat_test.lua
-python tools/package.py --hailstone ../hailstone-client --version 1.1.0
+python tools/package.py --hailstone ../hailstone-client --version 1.1.1
 ```
 
 The package command stages the runtime Lua files and license, then runs Hailstone's packager. Upload `dist/hailstone-addon.txt` and the ZIP it names to the same GitHub release. Hailstone picks up a regular published release when players install by repository name.

@@ -30,6 +30,7 @@ def main():
                 "--min-client", "0.7.2-beta", "--author", "fryguy503",
                 "--description", "Peggle for Hailstone. Thirteen boards, solo talents, 100% clears, and friend duels.",
                 "--caps", "commands,ui,chat,events", "--autoload",
+                "--required-tlos", "none", "--suggested-tlos", "none",
                 "--dir", str(stage), "--out", str(root / "dist"),
             ],
             check=True,
