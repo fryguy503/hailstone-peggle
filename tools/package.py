@@ -1,4 +1,4 @@
-"""Stage Peggle for Hailstone and build a portable release."""
+"""Stage Pegworks for Hailstone and build a portable release."""
 
 import argparse
 import shutil
@@ -28,7 +28,7 @@ def main():
                 sys.executable, str(packager),
                 "--name", "pegworks", "--kind", "script", "--version", args.version,
                 "--min-client", "0.7.2-beta", "--author", "fryguy503",
-                "--description", "Peggle for Hailstone. Thirteen boards, solo talents, 100% clears, and friend duels.",
+                "--description", "Pegworks for Hailstone. Thirteen boards, solo talents, 100% clears, and friend duels.",
                 "--caps", "commands,ui,chat,events", "--autoload",
                 "--required-tlos", "none", "--suggested-tlos", "none",
                 "--dir", str(stage), "--out", str(root / "dist"),

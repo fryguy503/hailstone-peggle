@@ -112,13 +112,13 @@ local function hasId(options, id)
 end
 
 local function decode(game, code)
-    if type(code) ~= "string" or #code > maxCodeLength then return nil, "Enter a valid Peggle code." end
+    if type(code) ~= "string" or #code > maxCodeLength then return nil, "Enter a valid Pegworks code." end
     code = code:match("^%s*(.-)%s*$")
     local versionText, kind, boardId, modeId, seedText, tail =
         code:match("^[Pp][Ww](%d)([CcRr])%-([A-Za-z]+)%-([A-Za-z]+)%-(%d+)(.*)$")
     local version = tonumber(versionText)
     local angleLimit = angleLimits[version]
-    if not angleLimit then return nil, "Enter a supported Peggle challenge or replay code." end
+    if not angleLimit then return nil, "Enter a supported Pegworks challenge or replay code." end
 
     kind, boardId, modeId = kind:upper(), boardId:lower(), modeId:lower()
     local seed = tonumber(seedText)

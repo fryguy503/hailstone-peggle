@@ -23,7 +23,7 @@ function ScoreChat.format(record)
         return nil, "Select a completed score."
     end
     local grouped = tostring(math.floor(score)):reverse():gsub("(%d%d%d)", "%1,"):reverse():gsub("^,", "")
-    return string.format("[Peggle] Personal best of %s on %s (%s).", grouped, record.boardName, record.modeName)
+    return string.format("[Pegworks] Personal best of %s on %s (%s).", grouped, record.boardName, record.modeName)
 end
 
 function ScoreChat.send(mq, channel, record)

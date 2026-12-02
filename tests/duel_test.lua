@@ -165,4 +165,4 @@ for i, angle in ipairs(longestRun.angles) do
     assert(longestEntry.angles[i] == angle and longestEntry.catcherTicks[i] == longestRun.launchCatcherTicks[i])
 end
 
-print("Peggle friend challenge, tell, and replay tests passed.")
+print("Pegworks friend challenge, tell, and replay tests passed.")

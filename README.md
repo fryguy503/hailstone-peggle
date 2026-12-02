@@ -1,18 +1,18 @@
-# Peggle for Hailstone
+# Pegworks for Hailstone
 
-Peggle is a peg-board arcade game for Hailstone. Aim a marble, chain rebounds, and clear the amber targets before you run out of shots. The catch tray sweeps while you aim, so you can time the launch to earn your shot back.
+Pegworks is a peg-board arcade game for Hailstone. Aim a marble, chain rebounds, and clear the amber targets before you run out of shots. The catch tray sweeps while you aim, so you can time the launch to earn your shot back.
 
 Play 13 original boards in Standard, Precision, or Practice mode. The **Boards** gallery shows your completion and lets you jump directly to any board. Each board and mode has a local score record, a best clear percentage, and separate markers for a win and a full clear.
 
 ## Install and play
 
 1. Use Hailstone 0.7.2-beta or newer. On the login screen, open **Add-ons**, then **Find add-ons**.
-2. Paste `fryguy503/hailstone-peggle`, choose **Look**, and review the install card.
-3. After entering the world, type `/peggle` to open or close the cabinet. Aim with the mouse and click to launch, or use the arrow keys and Space while the cabinet has focus.
+2. Paste `fryguy503/hailstone-pegworks`, choose **Look**, and review the install card.
+3. After entering the world, type `/pegworks` to open or close the cabinet. Aim with the mouse and click to launch, or use the arrow keys and Space while the cabinet has focus.
 
 The dotted guide shows the initial flight. Aim at an exposed upper-edge peg to see the arc that reaches it.
 
-Hailstone lists the add-on under its original install ID, `pegworks`. Updates preserve saved records, and `/pegworks` remains a shortcut.
+If you already have the add-on, update it from its installed entry in Add-ons. Updates preserve saved records.
 
 The release is a portable Lua add-on. A server must allow the add-on and grant `ui` and `commands` for the cabinet and its slash command. Score sharing and duel tells use `chat`, and tell listening uses `events`.
 
@@ -47,15 +47,11 @@ lua tests/game_test.lua
 lua tests/progress_test.lua
 lua tests/duel_test.lua
 lua tests/score_chat_test.lua
-python tools/package.py --hailstone ../hailstone-client --version 1.1.2
+python tools/package.py --hailstone ../hailstone-client --version 1.1.3
 ```
 
 The package command stages the runtime Lua files and license, then runs Hailstone's packager. Upload `dist/hailstone-addon.txt` and the ZIP it names to the same GitHub release. Hailstone picks up a regular published release when players install by repository name.
 
-## Credits and license
+## License
 
-Thanks to **PopCap Games** for the original World of Warcraft add-on and to **Ketho17 and the Peggle Classic contributors** for maintaining its source. This Hailstone release uses original code, boards, artwork, and powers. [Peggle Classic source](https://github.com/ketho-wow/wow_peggle) · [Peggle Classic project](https://www.curseforge.com/wow/addons/peggle-classic)
-
-The original release advertised 12 Quick Play stages. The maintained 2.4.2 source includes a playable 13th board, which sets the board count for this release. The source review also covered the original talent tiers, win and full-clear scoring, master powers, themed backgrounds, sprites, sound cues, duels, timed Battle play, and loot contests. [Upstream level data](https://github.com/ketho-wow/wow_peggle/blob/2.4.2/Levels.lua#L2-L17) · [Upstream game code](https://github.com/ketho-wow/wow_peggle/blob/2.4.2/Peggle.lua) · [Upstream graphics](https://github.com/ketho-wow/wow_peggle/tree/2.4.2/images) · [Upstream audio](https://github.com/ketho-wow/wow_peggle/tree/2.4.2/sounds)
-
-This add-on is All Rights Reserved, matching the upstream release's licensing model. Its personal-use permission is in [LICENSE](LICENSE).
+Pegworks ships original code, board layouts, and artwork. See [LICENSE](LICENSE) for personal-use terms.

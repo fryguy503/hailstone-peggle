@@ -4,7 +4,7 @@ local ScoreChat = require("score_chat")
 local Game = require("game")
 
 local record = {boardName = "Lantern Grove", modeName = "Standard", score = 12345}
-local expected = "[Peggle] Personal best of 12,345 on Lantern Grove (Standard)."
+local expected = "[Pegworks] Personal best of 12,345 on Lantern Grove (Standard)."
 assert(ScoreChat.format(record) == expected)
 assert(ScoreChat.format({boardName = "Lantern Grove", modeName = "Standard", score = 0}):find("best of 0", 1, true))
 for _, board in ipairs(Game.boards) do
@@ -33,4 +33,4 @@ end
 assert(#sent == 4)
 assert(not ScoreChat.send({cmd = function() error("mock permission failure") end}, "say", record))
 
-print("Peggle score formatting and chat submission tests passed.")
+print("Pegworks score formatting and chat submission tests passed.")

@@ -129,4 +129,4 @@ assert(Progress.reset(reloaded) and Progress.modifiers(reloaded).launcher == "ca
 assert(Progress.selectLauncher(reloaded, "ricochet") and not next(Progress.modifiers(reloaded)))
 assert(Progress.load(Game, {launcher = "unknown"}).launcher == "ricochet")
 
-print("Peggle talent budget, profile migration, and mastery records tests passed.")
+print("Pegworks talent budget, profile migration, and mastery records tests passed.")
