@@ -1,6 +1,6 @@
 -- Copyright 2026 fryguy503. All rights reserved. See LICENSE.
 local mq = require('mq')
-local ui = require('ImGui')
+local nativeUi = assert(ui)
 local Game = require('game')
 local Duel = require('duel')
 local Cabinet = require('cabinet')
@@ -288,7 +288,7 @@ mq.bind('/pegworks', function(args)
 end)
 
 mq.imgui.init('pegworks', function()
-    if state.open then Cabinet.draw(ui, state, state.now) end
+    if state.open then Cabinet.draw(nativeUi, state, state.now) end
 end)
 
 local last = mq.gettime()/1000

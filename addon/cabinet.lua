@@ -677,8 +677,8 @@ local function talentPage(c, ui, state)
             end
             if ui.IsMouseHoveringRect(c.x+(x+377)*c.scale, c.y+(y+9)*c.scale,
                 c.x+(x+482)*c.scale, c.y+(y+38)*c.scale) and ui.BeginTooltip() then
-                if reason then ui.Text('%s', reason)
-                elseif cost then ui.Text('Next rank: +%d %s', talent.effects[rank+1], talent.unit) end
+                if reason then ui.Text(reason)
+                elseif cost then ui.Text(string.format('Next rank: +%d %s', talent.effects[rank+1], talent.unit)) end
                 ui.EndTooltip()
             end
         end
@@ -892,7 +892,7 @@ function Cabinet.draw(ui, state, now)
     ui.PushStyleColor(ui.Col.FrameBgHovered, color.edge[1], color.edge[2], color.edge[3], 1)
     ui.PushStyleColor(ui.Col.Text, color.text[1], color.text[2], color.text[3], 1)
     local flags = ui.WindowFlags.NoScrollbar + ui.WindowFlags.NoScrollWithMouse + ui.WindowFlags.NoCollapse
-    local open, visible = ui.Begin('Pegworks###PegworksCabinet', state.open, flags)
+    local visible, open = ui.Begin('Pegworks###PegworksCabinet', state.open, flags)
     state.open = open
     if visible then
         local x, y = ui.GetCursorScreenPos()
